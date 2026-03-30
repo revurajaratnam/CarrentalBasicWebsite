@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        .container,ul{
+            display: flex;
+           
+            align-items: center;
+            justify-content:space-around;
+            gap:3em;
+            padding: 10px 1em;
+            padding-left:10em;
+            color:white;
+            background-color: black;
+        }
+        li{
+            list-style:none;
+        }
+        .container h1{
+            color: white;
+            margin-left: -8em;
+        }
+        .container1{
+                background-image: url(../01img.jpg);
+                background-repeat: no-repeat;
+                background-position:center;
+                background-size: cover;
+                width: 50em;
+                height: 30em;
+                margin-left: 25em;
+                margin-top:5em;
+                border-radius: 1em;
+                
+        }
+        .container1 h1 {
+            color:lightskyblue;
+            margin-left: 1em;
+            margin-bottom:50px;
+            font-size: 5em;
+        }
+        .container1 h3{
+            color: white;
+            margin-left: 5em;
+        }
+        .container1 #btn{
+             text-decoration: none;
+            color: white;
+            font-size: 2em;
+            margin-left: 5em;
+            padding: 1em 1em;
+            background-color: black;
+            border: solid 0.1em gray;
+            border-radius: 1em;
+        }
+        .container1 #h11{
+            margin-bottom: 1em;
+        }
+        .container1:focus{
+            background-color: gray;
+        }
+        .container1:hover{
+            background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CAR RENTAL SERVICES</h1>
+        <ul>
+            <li>HOME</li>
+            <li>SERVICES</li>
+            <li>PRODUCTS</li>
+            <li>ABOUT</li>
+        </ul>
+    </div>
+    <div class="container1">
+        <div class="content">
+            <h1>Ride</h1>
+            <h1 id="h11">You're Car</h1>
+            <a href="" id="btn">Book Now</a>
+        </div>
+    </div>
+</body>
+</html>
